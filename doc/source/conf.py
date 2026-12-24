@@ -76,9 +76,3 @@ myst_enable_extensions = ["fieldlist", "deflist"]
 
 html_theme = 'furo'
 html_static_path = ['_static']
-html_js_files = [
-    (
-        "https://antics-api.turtletech.us/antics.js",
-        {"defer": "defer", "data-token": "21ca8cd770ef4b728a65c9980258faee"},
-    ),
-]
