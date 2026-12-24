@@ -34,7 +34,27 @@
       }
     }
   }
-</style></head>
+</style>
+
+<script defer src="https://antics-api.turtletech.us/antics.js" data-token="21ca8cd770ef4b728a65c9980258faee" data-errors="true"></script>
+<script defer src="https://snapper.turtletech.us/sembr.js" data-sembr-engine="wasm"></script>
+<style>
+.manual-services{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem 1rem;padding:1rem 0;max-width:100%;box-sizing:border-box}
+.manual-services a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}
+.manual-services img{max-width:100%;height:auto}
+html:not([data-sembr]) .manual-services .sembr-toggle{display:none}
+.manual-services button.sembr-toggle{min-height:44px;white-space:normal;color:inherit}
+.manual-services :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.manual-services .service-provider{font-size:.9em;text-decoration:underline}
+@media(max-width:44rem){
+  article,main,.document,.navigation-next,.navigation-prev,.rgdesc-hero span,.rgdesc-btn{min-width:0;overflow-wrap:anywhere}
+  :is(article,main,.document) :is(code,.literal,.sig,.sig-param,.pre):not(pre *){white-space:normal;overflow-wrap:anywhere}
+  .navigation-next,.navigation-prev,.navigation-title,.navigation-prev span,.navigation-next span{min-width:0;white-space:normal;overflow-wrap:anywhere}
+  :is(article,main,.document) pre{max-width:100%;overflow-x:auto}
+  :is(article,main,.document) table{display:block;max-width:100%;overflow-x:auto}
+}
+</style>
+</head>
   <body>
     
     <script>
@@ -199,9 +219,9 @@
 <li class="toctree-l4"><a class="reference internal" href="apidocs/asv_bench_memray/asv_bench_memray.benchmarks.raymem.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">asv_bench_memray.benchmarks.raymem</span></code></a></li>
 </ul>
 </li>
+<li class="toctree-l3"><a class="reference internal" href="apidocs/asv_bench_memray/asv_bench_memray.__main__.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">asv_bench_memray.__main__</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="apidocs/asv_bench_memray/asv_bench_memray.profiles.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">asv_bench_memray.profiles</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="apidocs/asv_bench_memray/asv_bench_memray._version.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">asv_bench_memray._version</span></code></a></li>
-<li class="toctree-l3"><a class="reference internal" href="apidocs/asv_bench_memray/asv_bench_memray.__main__.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">asv_bench_memray.__main__</span></code></a></li>
 </ul>
 </li>
 </ul>
@@ -332,6 +352,7 @@ copy of the current version.</p>
       </div>
       <footer>
         
+
         <div class="related-pages">
           <a class="next-page" href="apidocs/index.html">
               <div class="page-info">
@@ -369,6 +390,25 @@ copy of the current version.</p>
           </div>
         </div>
         
+<div class="manual-services" role="group" aria-label="Reading, citations and statistics">
+  <a href="https://antics.turtletech.us/share/225803b0-92a2-4500-9092-345feb23ff10">
+    <img src="_static/badges/antics-badge.svg" alt="Stats by Antics" width="172" height="36" loading="lazy" referrerpolicy="no-referrer">
+  </a>
+  <a href="https://scimap.rgoswami.me/reports/asv_bench_memray#adoption">
+    <img src="_static/badges/meerkat-badge.svg" alt="Tracked with Meerkat" width="188" height="36" loading="lazy" referrerpolicy="no-referrer">
+  </a>
+  <a href="https://scimap.rgoswami.me/reports/asv_bench_memray#citation">
+    <img src="_static/badges/ookcite-badge.svg" alt="Cite with OokCite" width="172" height="36" loading="lazy" referrerpolicy="no-referrer">
+  </a>
+  <a href="https://snapper.turtletech.us/community/">
+    <img src="_static/badges/snapper-badge.svg" alt="Read with Snapper" width="172" height="36" loading="lazy" referrerpolicy="no-referrer">
+  </a>
+  <button type="button" class="sembr-toggle" aria-pressed="false">
+    One sentence per line <span class="sembr-state">off</span>
+  </button>
+  <a class="service-provider" href="https://turtletech.us/">TurtleTech ehf</a>
+</div>
+
       </footer>
     </div>
     <aside class="toc-drawer">
@@ -402,6 +442,5 @@ copy of the current version.</p>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/scripts/furo.js?v=46bd48cc"></script>
-    <script data-token="21ca8cd770ef4b728a65c9980258faee" defer="defer" src="https://antics-api.turtletech.us/antics.js"></script>
     </body>
 </html>
