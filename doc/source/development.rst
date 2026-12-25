@@ -77,20 +77,6 @@ metadata instead
 Sphinx sets ``release`` from the same reader
 (`release <https://www.sphinx-doc.org/en/master/usage/configuration.html#confval-release>`_).
 
-``tbump.toml`` and the towncrier examples in ``doc/changelog.d/readme.md``
-are generated with cog (`cog <https://nedbatchelder.com/code/cog/>`_).
-Check and regenerate them from the repository root::
-
-   cog --check tbump.toml doc/changelog.d/readme.md
-   cog -r tbump.toml doc/changelog.d/readme.md
-   python tests/test_version_consistency.py
-
-The ``cog`` command comes from the PyPI package ``cogapp``, listed in
-the ``rel`` extra. Releases still use tbump
-(`tbump <https://github.com/your-tools/tbump>`_) and towncrier
-(`towncrier <https://towncrier.readthedocs.io/>`_). tbump edits
-``pyproject.toml``, then its ``before_commit`` hook runs ``cog -r`` so
-the generated copies follow that edit. Fragment files under
-``doc/changelog.d`` stay the changelog source. Past headings in
-``CHANGELOG.md`` are towncrier output for those releases, not a second
-copy of the current version.
+A release is a tag ``vX.Y.Z``. The `shared release guide
+<https://github.com/stackhands/.github/blob/main/RELEASING.md>`_ has its steps.
+Fragments under ``doc/changelog.d`` are the source of ``CHANGELOG.md``.
