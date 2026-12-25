@@ -1,7 +1,7 @@
 ASV Memray Benchmark Plugin documentation
 =========================================
 
-``asv_bench_memray`` is an externally defined ``memray`` benchmark plugin for
+``asv_bench_memray`` is a benchmark plugin that measures peak memory with ``memray`` for
 :doc:`asv <asv:index>` using :doc:`asv_runner <asv_runner:index>`.
 
 .. toctree::
@@ -10,6 +10,7 @@ ASV Memray Benchmark Plugin documentation
 
    development
    apidocs/index
+   changelog
 
 Usage
 =====
@@ -97,10 +98,21 @@ When a profile is saved, the HTML is the last sample.
     <https://github.com/HaoZeke/asv_samples>`_ has a dedicated branch for
     testing ``asv_bench_memray``.
 
-License
--------
+Profiles in asv-tachyon
+=======================
 
-MIT.
+`asv-tachyon <https://haozeke.github.io/asv_tachyon/>`_ opens the memray page of a
+``ray_*`` benchmark in its Explore view:
+
+.. code:: sh
+
+   ASV_BENCH_MEMRAY_PROFILE=1 asv run --bench ray_
+   asv publish
+   python -m asv_bench_memray profiles publish --html-dir .asv/html
+   asv-tachyon serve .asv/html --open
+
+``ray_sum.ray_save_profile = True`` turns the profile on for one benchmark. The pages go to
+``.asv/profiles/memray/``, or to the folder that ``ASV_BENCH_MEMRAY_PROFILE_DIR`` states.
 
 Indices and tables
 ==================

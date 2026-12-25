@@ -64,19 +64,8 @@ project. The ``memray-plugin`` branch of `asv_samples
 Version
 -------
 
-The version is written by hand once, as ``version`` under ``[project]``
-in ``pyproject.toml``. PEP 621 defines that field
-(`version <https://peps.python.org/pep-0621/#version>`_). Hatchling
-publishes the static field
-(`static version <https://hatch.pypa.io/latest/version/#static>`_).
+``pyproject.toml`` states the version. ``asv_bench_memray.__version__`` reads it there in a
+checkout, and from the metadata of an installed wheel.
 
-``asv_bench_memray.__version__`` reads that field from a checkout. An
-installed wheel has no ``pyproject.toml``, so it reads the distribution
-metadata instead
-(`importlib.metadata <https://docs.python.org/3/library/importlib.metadata.html>`_).
-Sphinx sets ``release`` from the same reader
-(`release <https://www.sphinx-doc.org/en/master/usage/configuration.html#confval-release>`_).
-
-A release is a tag ``vX.Y.Z``. The `shared release guide
-<https://github.com/stackhands/.github/blob/main/RELEASING.md>`_ has its steps.
-Fragments under ``doc/changelog.d`` are the source of ``CHANGELOG.md``.
+A release is a tag ``vX.Y.Z``. The `shared release guide <https://github.com/stackhands/.github/blob/main/RELEASING.md>`_ has its steps.
+The files in ``changelog.d`` become the next section of ``CHANGELOG.md``.

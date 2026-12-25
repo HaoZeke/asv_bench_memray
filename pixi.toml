@@ -1,0 +1,19 @@
+[workspace]
+name = "asv_bench_memray"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[feature.docs.dependencies]
+emacs = ">=30"
+python = ">=3.12"
+
+[feature.docs.pypi-dependencies]
+asv_bench_memray = { path = ".", editable = true }
+meerkat-stats = { git = "https://github.com/TurtleTech-ehf/meerkat", tag = "v0.10.0", extras = ["site"] }
+sphinx-autodoc2 = "*"
+
+[feature.docs.tasks]
+docbld = "sphinx-build -W --keep-going docs/source docs/build"
+
+[environments]
+docs = { features = ["docs"], no-default-feature = true }
