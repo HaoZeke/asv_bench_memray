@@ -4,6 +4,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="Development" href="development.html">
+        <link rel="canonical" href="https://haozeke.github.io/asv_bench_memray/index.html">
 
     <!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>ASV Memray Benchmark 0.1.2 documentation</title>
@@ -38,6 +39,31 @@
 
 <script defer src="https://antics-api.turtletech.us/antics.js" data-token="21ca8cd770ef4b728a65c9980258faee" data-errors="true"></script>
 <script defer src="https://snapper.turtletech.us/sembr.js" data-sembr-engine="wasm"></script>
+
+<meta name="description" content="Use Memray with Airspeed Velocity to track memory allocation, configure tracing and choose warmup and repeat settings.">
+<meta property="og:type" content="website">
+
+
+<meta property="og:title" content="ASV Memray Benchmark Plugin documentation | ASV Memray Benchmark">
+<meta property="og:description" content="Use Memray with Airspeed Velocity to track memory allocation, configure tracing and choose warmup and repeat settings.">
+<meta property="og:url" content="https://haozeke.github.io/asv_bench_memray/index.html">
+<meta property="og:image" content="https://haozeke.github.io/asv_bench_memray/_static/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://haozeke.github.io/asv_bench_memray/_static/preview.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "asv_bench_memray",
+  "description": "Use Memray with Airspeed Velocity to track memory allocation, configure tracing and choose warmup and repeat settings.",
+  "url": "https://haozeke.github.io/asv_bench_memray/",
+  "codeRepository": "https://github.com/HaoZeke/asv_bench_memray",
+  "programmingLanguage": "Python",
+  "image": "https://haozeke.github.io/asv_bench_memray/_static/preview.png"
+}
+</script>
+
 <style>
 .manual-services{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem 1rem;padding:1rem 0;max-width:100%;box-sizing:border-box}
 .manual-services a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}
@@ -192,7 +218,7 @@ html:not([data-sembr]) .manual-services .sembr-toggle{display:none}
           <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
         </button>
       </div>
-      <label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
         <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
       </label>
     </div>
@@ -259,7 +285,7 @@ html:not([data-sembr]) .manual-services .sembr-toggle{display:none}
               <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
             </button>
           </div>
-          <label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
             <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
           </label>
         </div>
@@ -283,9 +309,8 @@ html:not([data-sembr]) .manual-services .sembr-toggle{display:none}
 </li>
 </ul>
 </div>
-</section>
 <section id="usage">
-<h1>Usage<a class="headerlink" href="#usage" title="Link to this heading">¶</a></h1>
+<h2>Usage<a class="headerlink" href="#usage" title="Link to this heading">¶</a></h2>
 <p>In your <code class="docutils literal notranslate"><span class="pre">asv.conf.json</span></code> add the following to the requirements matrix:</p>
 <div class="highlight-json notranslate"><div class="highlight"><pre><span></span><span class="nt">"matrix"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">"req"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
@@ -329,7 +354,7 @@ html:not([data-sembr]) .manual-services .sembr-toggle{display:none}
 </div>
 </section>
 <section id="allocator-tracing-warmup-and-repeat">
-<h1>Allocator tracing, warmup, and repeat<a class="headerlink" href="#allocator-tracing-warmup-and-repeat" title="Link to this heading">¶</a></h1>
+<h2>Allocator tracing, warmup, and repeat<a class="headerlink" href="#allocator-tracing-warmup-and-repeat" title="Link to this heading">¶</a></h2>
 <p><code class="docutils literal notranslate"><span class="pre">warmup_time</span></code> and <code class="docutils literal notranslate"><span class="pre">repeat</span></code> use the same attribute names as timing
 benchmarks. Warmup calls run outside the tracker. Each repeat is its own
 memray capture. A <code class="docutils literal notranslate"><span class="pre">repeat</span></code> of 1 (the default) returns that peak as an
@@ -358,18 +383,19 @@ When a profile is saved, the HTML is the last sample.</p>
 <p>The GitHub repository at <a class="reference external" href="https://github.com/HaoZeke/asv_samples">asv_samples</a> has a dedicated branch for
 testing <code class="docutils literal notranslate"><span class="pre">asv_bench_memray</span></code>.</p>
 </div>
+</section>
 <section id="license">
 <h2>License<a class="headerlink" href="#license" title="Link to this heading">¶</a></h2>
 <p>MIT.</p>
 </section>
-</section>
 <section id="indices-and-tables">
-<h1>Indices and tables<a class="headerlink" href="#indices-and-tables" title="Link to this heading">¶</a></h1>
+<h2>Indices and tables<a class="headerlink" href="#indices-and-tables" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p><a class="reference internal" href="genindex.html"><span class="std std-ref">Index</span></a></p></li>
 <li><p><a class="reference internal" href="py-modindex.html"><span class="std std-ref">Module Index</span></a></p></li>
 <li><p><a class="reference internal" href="search.html"><span class="std std-ref">Search Page</span></a></p></li>
 </ul>
+</section>
 </section>
 
         </article>
@@ -425,8 +451,30 @@ testing <code class="docutils literal notranslate"><span class="pre">asv_bench_m
 
       </footer>
     </div>
-    <aside class="toc-drawer no-toc">
+    <aside class="toc-drawer">
       
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">ASV Memray Benchmark Plugin documentation</a><ul>
+<li><a class="reference internal" href="#usage">Usage</a></li>
+<li><a class="reference internal" href="#allocator-tracing-warmup-and-repeat">Allocator tracing, warmup, and repeat</a></li>
+<li><a class="reference internal" href="#license">License</a></li>
+<li><a class="reference internal" href="#indices-and-tables">Indices and tables</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
       
       
     </aside>
