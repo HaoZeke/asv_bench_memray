@@ -12,7 +12,7 @@ ASV Memray Benchmark Plugin documentation
    apidocs/index
 
 Usage
-=====
+-----
 
 In your ``asv.conf.json`` add the following to the requirements matrix:
 
@@ -62,7 +62,7 @@ Which should result in something roughly like:
    ASV_RUNNER_PATH="../asv_runner" asv run --bench sum  8.72s user 3.04s system 99% cpu 11.877 total
 
 Allocator tracing, warmup, and repeat
-======================================
+--------------------------------------
 
 ``warmup_time`` and ``repeat`` use the same attribute names as timing
 benchmarks. Warmup calls run outside the tracker. Each repeat is its own
@@ -103,7 +103,7 @@ License
 MIT.
 
 Indices and tables
-==================
+------------------
 
 * :ref:`genindex`
 * :ref:`modindex`
