@@ -4,6 +4,31 @@
 {{ super() }}
 <script defer src="https://antics-api.turtletech.us/antics.js" data-token="21ca8cd770ef4b728a65c9980258faee" data-errors="true"></script>
 <script defer src="https://snapper.turtletech.us/sembr.js" data-sembr-engine="wasm"></script>
+{% set card = meta.cover %}
+<meta name="description" content="{{ meta.description|e }}">
+<meta property="og:type" content="website">
+{% set page_names = {"genindex": "Index", "py-modindex": "Python modules", "search": "Search"} %}
+{% set page_title = title|striptags|trim or page_names.get(pagename, project) %}
+<meta property="og:title" content="{{ page_title|e }} | {{ project|e }}">
+<meta property="og:description" content="{{ meta.description|e }}">
+<meta property="og:url" content="{{ pageurl|e }}">
+<meta property="og:image" content="{{ card|e }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ card|e }}">
+{% if pagename == "index" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "asv_bench_memray",
+  "description": "Use Memray with Airspeed Velocity to track memory allocation, configure tracing and choose warmup and repeat settings.",
+  "url": "https://haozeke.github.io/asv_bench_memray/",
+  "codeRepository": "https://github.com/HaoZeke/asv_bench_memray",
+  "programmingLanguage": "Python",
+  "image": "https://haozeke.github.io/asv_bench_memray/_static/preview.png"
+}
+</script>
+{% endif %}
 <style>
 .manual-services{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem 1rem;padding:1rem 0;max-width:100%;box-sizing:border-box}
 .manual-services a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}

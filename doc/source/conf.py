@@ -49,6 +49,7 @@ release = _read_project_version()
 extensions = [
     "autodoc2",
     "myst_parser",
+    "sphinx_sitemap",
     "sphinx.ext.intersphinx",
     "sphinx.ext.viewcode",  # Links to source code
 ]
@@ -76,3 +77,29 @@ myst_enable_extensions = ["fieldlist", "deflist"]
 
 html_theme = 'furo'
 html_static_path = ['_static']
+html_baseurl = 'https://haozeke.github.io/asv_bench_memray/'
+sitemap_url_scheme = '{link}'
+html_extra_path = ['robots.txt', 'llms.txt']
+
+
+def _page_metadata(app, pagename, templatename, context, doctree):
+    """Use a page summary or a named manual entry for reference pages."""
+    from docutils import nodes
+
+    meta = dict(context.get("meta") or {})
+    if not meta.get("image") and not meta.get("cover"):
+        meta["cover"] = html_baseurl + "_static/preview.png"
+    if not meta.get("description"):
+        summary = "Use Memray with Airspeed Velocity to track memory allocation, configure tracing and choose warmup and repeat settings."
+        if pagename != "index" and doctree is not None:
+            for node in doctree.findall(nodes.paragraph):
+                text = " ".join(node.astext().split())
+                if len(text) >= 45:
+                    summary = text if len(text) <= 170 else text[:167].rsplit(" ", 1)[0] + "..."
+                    break
+        meta["description"] = summary
+    context["meta"] = meta
+
+
+def setup(app):
+    app.connect("html-page-context", _page_metadata, priority=450)

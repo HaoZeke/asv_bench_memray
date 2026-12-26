@@ -1,0 +1,8 @@
+# asv_bench_memray
+
+> Use Memray with Airspeed Velocity to track memory allocation, configure tracing and choose warmup and repeat settings.
+
+- [Manual](https://haozeke.github.io/asv_bench_memray/)
+- [API index](https://haozeke.github.io/asv_bench_memray/genindex.html)
+- [Source](https://github.com/HaoZeke/asv_bench_memray)
+- [Sitemap](https://haozeke.github.io/asv_bench_memray/sitemap.xml)

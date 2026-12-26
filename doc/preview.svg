@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+  <title id="title">asv_bench_memray</title>
+  <desc id="desc">Use Memray with Airspeed Velocity to track memory allocation, configure tracing and choose warmup and repeat settings.</desc>
+  <rect width="1200" height="630" fill="#132137"/>
+  <path d="M712 0h488v630H712z" fill="#f9bb8a"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#faf7ed">
+    <text x="62" y="90" fill="#f9bb8a" font-size="22" font-weight="bold" letter-spacing="4">BENCHMARKS</text>
+    <text x="56" y="285" font-weight="bold" font-size="84" letter-spacing="-3">ASV Memray</text>
+    <text x="61" y="407" font-size="35">Trace memory allocation</text>
+    <text x="61" y="455" font-size="35">in an ASV benchmark.</text>
+    <path d="M62 533h585" stroke="#6b7889"/>
+    <text x="62" y="579" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#f9bb8a">haozeke.github.io/asv_bench_memray</text>
+  </g>
+  <g transform="translate(780 140)">
+    <rect x="0" y="297" width="347" height="49" fill="#132137"/>
+    <rect x="0" y="241" width="149" height="49" fill="#faf7ed"/>
+    <rect x="0" y="185" width="61" height="49" fill="#ce663f"/>
+    <rect x="66" y="185" width="83" height="49" fill="#ce663f"/>
+    <rect x="154" y="241" width="193" height="49" fill="#faf7ed"/>
+    <rect x="154" y="185" width="149" height="49" fill="#ce663f"/>
+    <rect x="308" y="185" width="39" height="49" fill="#ce663f"/>
+    <rect x="154" y="129" width="61" height="49" fill="#132137"/>
+    <rect x="220" y="129" width="83" height="49" fill="#132137"/>
+    <rect x="220" y="73" width="39" height="49" fill="#ce663f"/>
+    <rect x="264" y="73" width="39" height="49" fill="#ce663f"/>
+    <rect x="264" y="17" width="39" height="49" fill="#faf7ed"/>
+    <rect x="0" y="129" width="39" height="49" fill="#132137"/>
+  </g>
+</svg>
