@@ -26,6 +26,10 @@ Issues = "https://github.com/HaoZeke/asv_bench_memray/issues"
 Source = "https://github.com/HaoZeke/asv_bench_memray"
 
 [project.optional-dependencies]
+test = [
+    "pytest>=8.0",
+    "cogapp==3.6.0",
+]
 lint = [
     "ruff>=0.0.265",
 ]
@@ -44,6 +48,8 @@ build-backend = "hatchling.build"
 
 [tool.ruff]
 line-length = 88
+
+[tool.ruff.lint]
 extend-ignore = [
     "E741", # Do not use variables named 'I', 'O', or 'l'
 ]
