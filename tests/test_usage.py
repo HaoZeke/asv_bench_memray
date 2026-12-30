@@ -47,9 +47,7 @@ def test_plain_class_is_wrapped(tmp_path):
     root = tmp_path / SUITE
     _write_suite(
         root,
-        "class MyBenchmark:\n"
-        "    def ray_sum(self):\n"
-        "        return bytearray(16384)\n",
+        "class MyBenchmark:\n    def ray_sum(self):\n        return bytearray(16384)\n",
     )
     found = _discover(root)
     bench = next(b for b in found if b.name.endswith("MyBenchmark.ray_sum"))
