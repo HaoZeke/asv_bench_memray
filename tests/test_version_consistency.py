@@ -97,7 +97,7 @@ _PROJECT_VERSION_CASES = (
     ),
     (
         "missing-version",
-        "[project]\nname = \"sample\"\n",
+        '[project]\nname = "sample"\n',
         RuntimeError,
     ),
 )
