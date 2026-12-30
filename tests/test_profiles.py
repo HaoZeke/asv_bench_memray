@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import json
-from pathlib import Path
 
 from asv_bench_memray.profiles import profile_key, publish, register_profile
 

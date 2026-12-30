@@ -109,9 +109,7 @@ def register_profile(
 
     entries.append({"bench": bench, "file": dest.name, "kind": KIND})
     if rev is not None and rev != "":
-        entries.append(
-            {"bench": bench, "file": dest.name, "kind": KIND, "rev": rev}
-        )
+        entries.append({"bench": bench, "file": dest.name, "kind": KIND, "rev": rev})
     registry["entries"] = entries
     save_registry(root, registry)
     return dest

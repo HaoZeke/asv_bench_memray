@@ -59,11 +59,7 @@ def _version_in_pyproject(path: Path) -> str:
     found: str | None = None
     for line in path.read_text(encoding="utf-8").splitlines():
         stripped = line.strip()
-        if (
-            stripped.startswith("[")
-            and stripped.endswith("]")
-            and "=" not in stripped
-        ):
+        if stripped.startswith("[") and stripped.endswith("]") and "=" not in stripped:
             # Any other table, including an array table such as
             # [[tool.towncrier.type]], ends the [project] section.
             in_project = stripped == "[project]"
