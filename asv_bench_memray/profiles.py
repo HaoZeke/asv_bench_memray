@@ -10,7 +10,9 @@ Same sidecar contract as asv_bench_tachyon::
     }
 
 During ``asv run``, ray_* benchmarks with profile saving enabled write
-HTML under ``.asv/profiles/memray/`` (or ``$ASV_BENCH_MEMRAY_PROFILE_DIR``).
+HTML under ``$ASV_CONF_DIR/.asv/profiles/memray/`` (falling back to
+``.asv/profiles/memray/`` when ``ASV_CONF_DIR`` is unset, or overridden by
+``$ASV_BENCH_MEMRAY_PROFILE_DIR``).
 After ``asv publish``::
 
     python -m asv_bench_memray profiles publish --html-dir .asv/html
@@ -42,7 +44,7 @@ def profile_key(bench: str, rev: str | int | None = None) -> str:
 
 
 def default_profile_dir(results_dir: str | Path | None = None) -> Path:
-    env = os.environ.get("ASV_BENCH_MEMRAY_PROFILE_DIR")
+    env = os.environ.get("ASV_BENCH_MEMRAY_PROFILE_DIR", "").strip()
     if env:
         p = Path(env)
         p.mkdir(parents=True, exist_ok=True)
@@ -50,7 +52,8 @@ def default_profile_dir(results_dir: str | Path | None = None) -> Path:
     if results_dir is not None:
         base = Path(results_dir).parent
     else:
-        base = Path(".asv")
+        conf_dir = os.environ.get("ASV_CONF_DIR", "").strip()
+        base = Path(conf_dir) / ".asv" if conf_dir else Path(".asv")
     out = base / "profiles" / KIND
     out.mkdir(parents=True, exist_ok=True)
     return out

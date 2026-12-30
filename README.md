@@ -82,15 +82,15 @@ method, export `ASV_BENCH_MEMRAY_PROFILE=1` (or set
 `ASV_BENCH_MEMRAY_PROFILE_DIR` to an absolute output directory):
 
 ```bash
-ASV_BENCH_MEMRAY_PROFILE=1 ASV_BENCH_MEMRAY_PROFILE_DIR="$PWD/.asv/profiles/memray" \
-  asv run --bench ray_
+ASV_BENCH_MEMRAY_PROFILE=1 asv run --bench ray_
 
 asv publish
 python -m asv_bench_memray profiles publish --html-dir .asv/html
 asv-tachyon serve .asv/html --open
 ```
 
-Artifacts default to `.asv/profiles/memray/` (overridden by
+During `asv run`, artifacts default to `$ASV_CONF_DIR/.asv/profiles/memray/`
+(falling back to `.asv/profiles/memray/` outside `asv`, or overridden by
 `ASV_BENCH_MEMRAY_PROFILE_DIR`). `profiles publish` merges into the same
 `profiles.json` sidecar used by `asv_bench_tachyon`, and `python -m
 asv_bench_memray profiles show` prints the local registry.
