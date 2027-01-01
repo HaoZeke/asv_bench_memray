@@ -1,0 +1,16 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Contact: mailto:security@turtletech.us
+Expires: 2027-12-31T23:59:59Z
+Encryption: openpgp4fpr:74B1F67D8E43A94A755407689CCCE36402CB49A6
+Preferred-Languages: en
+Canonical: https://haozeke.github.io/asv_bench_memray/.well-known/security.txt
+
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTLWnIjE7Jxfx+YNxaG0nKo6W94UwUCazdBfgAKCRCG0nKo6W94
+UxsrAPwIsW8Ksm1QeVLgBUp9zbEO7qdtkudAOK7qkVPo67u5TwD+IemVGmMOiH6I
+qYr328z5+t8aefopj8nLrIaQZROFCAM=
+=2yo7
+-----END PGP SIGNATURE-----
