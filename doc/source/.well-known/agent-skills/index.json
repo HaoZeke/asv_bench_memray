@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "asv-bench-memray",
+      "type": "skill-md",
+      "description": "Documentation for tracking Python memory allocations in Airspeed Velocity (ASV) benchmarks with Memray.",
+      "url": "https://haozeke.github.io/asv_bench_memray/.well-known/agent-skills/asv-bench-memray/SKILL.md",
+      "digest": "sha256:56f050a6f365041cb5b500cfb7ec2ef03a7ab5c44ac10660fc0c9a20ed216c49"
+    }
+  ]
+}

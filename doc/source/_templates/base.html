@@ -2,6 +2,9 @@
 
 {% block extrahead %}
 {{ super() }}
+<meta name="color-scheme" content="light dark">
+<link rel="service-doc" href="https://haozeke.github.io/asv_bench_memray/llms.txt">
+<script defer src="{{ pathto('_static/webmcp.js', 1) }}"></script>
 <script defer src="https://antics-api.turtletech.us/antics.js" data-token="21ca8cd770ef4b728a65c9980258faee" data-errors="true"></script>
 <script defer src="https://snapper.turtletech.us/sembr.js" data-sembr-engine="wasm"></script>
 {% set card = meta.cover %}
